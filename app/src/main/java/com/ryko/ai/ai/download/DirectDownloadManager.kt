@@ -55,8 +55,8 @@ class DirectDownloadManager(context: Context) {
         if (temporaryFile.exists()) temporaryFile.delete()
 
         val available = StatFs(downloadDirectory.absolutePath).availableBytes
-        val minimumFree = if (asset.id.startsWith("qwen")) 650L * 1024L * 1024L else 5L * 1024L * 1024L
-        require(available >= minimumFree) { "Not enough free storage for this download." }
+        val required = (asset.expectedSizeBytes ?: (5L * 1024L * 1024L)) + 150L * 1024L * 1024L
+        require(available >= required) { "Not enough free storage. Keep extra space for verification and installation." }
 
         val request = DownloadManager.Request(Uri.parse(asset.url))
             .setTitle(asset.title)
