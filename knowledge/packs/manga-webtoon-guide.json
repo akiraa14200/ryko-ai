@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "manga-webtoon-guide",
+  "title": "Manga & Webtoon Guide",
+  "version": 1,
+  "entries": [
+    {
+      "id": "manga-definition",
+      "title": "What manga means",
+      "content": "Manga refers to comics and graphic storytelling associated with Japan. Manga is published in many genres and formats, including magazines, digital platforms, collected volumes and one-shots. Reading direction varies by edition, but Japanese editions are commonly read from right to left.",
+      "tags": "manga Japan comics reading",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "manhwa-definition",
+      "title": "What manhwa means",
+      "content": "Manhwa refers to comics associated with Korea. Modern digital manhwa is often released as vertically scrolling webtoons, though print and page-based formats also exist. Korean print editions may use different reading directions depending on publication.",
+      "tags": "manhwa Korea comics",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "manhua-definition",
+      "title": "What manhua means",
+      "content": "Manhua refers to comics associated with Chinese-language publishing traditions, including works from mainland China, Taiwan and Hong Kong. Formats and reading directions vary by region, platform and edition.",
+      "tags": "manhua China comics",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "webtoon-definition",
+      "title": "What a webtoon is",
+      "content": "A webtoon is a digital comic format designed for online reading, commonly using a vertical scroll layout optimised for phones. The term is also used for the Korean-origin digital comics ecosystem, but webtoons are now created internationally.",
+      "tags": "webtoon digital vertical scroll",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "one-shot",
+      "title": "What a one-shot means",
+      "content": "A one-shot is a self-contained comic story published as a single chapter or instalment. Some one-shots later receive a full serialization, but that is not guaranteed.",
+      "tags": "one shot chapter serialization",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "serialization",
+      "title": "What serialization means",
+      "content": "Serialization is the publication of a story in instalments over time. A serialized work may appear weekly, monthly, irregularly or seasonally. A collected volume later groups multiple chapters together.",
+      "tags": "serialization chapters volume",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "scanlation",
+      "title": "Scanlation terminology",
+      "content": "Scanlation is a fan-made scan and translation of a comic. Availability and legality depend on rights, permissions and local law. For official reading, use the publisher or licensed platform when available.",
+      "tags": "scanlation fan translation official legal",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "light-novel",
+      "title": "Light novels and web novels",
+      "content": "Light novels are prose fiction published in a format associated with Japanese popular fiction, often with illustrations. Web novels are prose stories first serialized online. Either may later receive manga or anime adaptations, but adaptation status must be verified.",
+      "tags": "light novel web novel prose adaptation",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "chapter-volume",
+      "title": "Chapters, volumes and seasons",
+      "content": "A chapter is an individual instalment. A volume collects multiple chapters into a book or digital edition. A webtoon season is a release grouping that may include a break before the next season; it is not the same thing as a print volume.",
+      "tags": "chapter volume season terminology",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "comic-status",
+      "title": "Comic publication status",
+      "content": "Common status labels include ongoing, completed, on hiatus, cancelled and unknown. A season break does not necessarily mean a series is completed. Verify status from the publisher or creator's official channel where possible.",
+      "tags": "ongoing completed hiatus status",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    }
+  ]
+}
