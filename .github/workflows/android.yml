@@ -2,9 +2,9 @@ name: Android CI
 
 on:
   push:
-    branches: [main, architecture-foundation]
+    branches: [main, architecture-foundation, phase-2-model-manager]
   pull_request:
-    branches: [main]
+    branches: [main, architecture-foundation]
   workflow_dispatch:
 
 jobs:
