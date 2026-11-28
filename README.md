@@ -1,6 +1,6 @@
 # Ryko AI
 
-Ryko AI is a native Android anime and manga intelligence assistant. Its language model runs locally on the device; online services are used only as optional information sources.
+Ryko AI is a native Android anime and manga intelligence assistant. Its language model will run locally on the device; online services are used only as optional information sources.
 
 ## Product principles
 
@@ -9,11 +9,25 @@ Ryko AI is a native Android anime and manga intelligence assistant. Its language
 - **Evidence-led answers:** preserve source URLs, retrieval times, and confidence; disclose conflicts and uncertainty.
 - **Selective research:** query only sources relevant to the user's question.
 - **Privacy:** conversations, preferences, and model inference remain on the device.
-- **Device-aware:** target the user's Realme RMX5070 (8 GB RAM) with adaptive model selection and memory safeguards.
+- **Device-aware:** target the Realme RMX5070 (8 GB RAM) with adaptive model selection and memory safeguards.
 
-## Current project status
+## Repository status
 
-The repository is being initialized from the approved architecture. See [the implementation specification](docs/IMPLEMENTATION_SPEC.md) for the architecture, source policies, module boundaries, performance requirements, and delivery phases.
+The architecture-foundation branch contains the approved implementation specification and the first Android project scaffold.
+
+### Phase 1 foundation included
+
+- Kotlin Android application with Jetpack Compose and Material 3.
+- Home, Chat, Explore, and AI Control Centre navigation.
+- Ryko dark theme.
+- Hilt application setup.
+- Room and DataStore dependencies.
+- LocalModelRuntime interface and a clearly labelled preview-only implementation.
+- GitHub Actions workflow for debug APK assembly and unit tests.
+
+**Build status:** CI workflow has been added, but a successful Android build has not yet been verified. The preview runtime is not a real language model. Native inference is planned for Phase 2.
+
+See the implementation specification at docs/IMPLEMENTATION_SPEC.md for architecture, source policies, module boundaries, performance requirements, and delivery phases.
 
 ## Non-goals
 
@@ -23,11 +37,11 @@ The repository is being initialized from the approved architecture. See [the imp
 - No automatic mass collection or permanent mirroring of third-party catalogues.
 - No assumption that a 4B model will run reliably until it passes physical-device tests.
 
-## Initial development sequence
+## Development sequence
 
-1. Establish the Android/Kotlin/Compose project foundation.
-2. Implement local storage and the model-runtime abstraction.
-3. Benchmark candidate on-device GGUF models on the target phone.
-4. Add catalogue adapters and evidence provenance.
-5. Add selective research, news aggregation, and background synchronization.
-6. Add spoiler-aware answer generation and release-quality tests.
+1. Android project foundation and CI.
+2. Local AI runtime, model manager, and device benchmarks.
+3. Local knowledge schema, FTS5, AniList and Jikan adapters.
+4. Selective research, RSS, official sources, Wikipedia and Wikidata.
+5. Evidence ranking, answer verification, and spoiler controls.
+6. Background synchronization, news intelligence, and UI hardening.
