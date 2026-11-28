@@ -20,7 +20,8 @@ sealed interface ModelRuntimeState {
 
 data class GenerationRequest(
     val prompt: String,
-    val maxTokens: Int = 512
+    val maxTokens: Int = 512,
+    val localKnowledgeContext: String = ""
 )
 
 sealed interface GenerationEvent {
