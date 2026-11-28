@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "storytelling-genres",
+  "title": "Storytelling & Genres",
+  "version": 1,
+  "entries": [
+    {
+      "id": "isekai",
+      "title": "Isekai",
+      "content": "Isekai is a story category in which a character travels to, is transported to, reincarnates in or becomes connected to another world. The other world may be fantasy, game-like, futuristic or otherwise unfamiliar.",
+      "tags": "isekai fantasy reincarnation",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "regression",
+      "title": "Regression stories",
+      "content": "Regression stories involve a character returning to an earlier point in their own timeline, often retaining memories or knowledge of a previous life or future. Do not confuse regression with time travel that changes location without resetting the character's personal timeline.",
+      "tags": "regression time reset timeline",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "transmigration",
+      "title": "Transmigration",
+      "content": "Transmigration commonly describes a character's consciousness moving into another person's body or a fictional world. Exact usage varies across novels, manga and webtoon communities, so explain the story's specific mechanism rather than assuming every work uses the same rules.",
+      "tags": "transmigration possession body",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "cultivation",
+      "title": "Cultivation fantasy",
+      "content": "Cultivation fantasy often follows characters who train to improve spiritual, physical or supernatural abilities through stages, techniques, resources and trials. The genre is strongly associated with Chinese xianxia and related fantasy traditions, but terminology differs between works.",
+      "tags": "cultivation xianxia martial fantasy",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "murim",
+      "title": "Murim stories",
+      "content": "Murim is a fictional martial-world setting inspired by wuxia traditions, commonly featuring martial sects, clans, masters, rival schools, techniques and codes of honour. Individual works create their own systems and should not be treated as historical descriptions.",
+      "tags": "murim wuxia martial arts sect",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "power-fantasy",
+      "title": "Power fantasy",
+      "content": "A power fantasy centres on the appeal of a protagonist gaining or demonstrating exceptional capability, influence or control. It can be used for action, comedy, drama or wish-fulfilment, and does not automatically mean the story lacks tension.",
+      "tags": "power fantasy protagonist strength",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "coming-of-age",
+      "title": "Coming-of-age",
+      "content": "A coming-of-age story focuses on a character's transition toward maturity, identity and responsibility. Growth may be emotional, social, moral or practical, and does not require a character to reach a particular age.",
+      "tags": "coming of age character growth",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "antihero",
+      "title": "Antihero",
+      "content": "An antihero is a central character who lacks some conventional heroic qualities, such as idealism, generosity or moral consistency. An antihero is not automatically a villain; motivations, choices and consequences determine how the character functions in the story.",
+      "tags": "antihero protagonist villain",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "deuteragonist",
+      "title": "Deuteragonist",
+      "content": "A deuteragonist is a character who is second in narrative importance after the protagonist. The role may be a friend, rival, partner or opposing figure. It is a structural term, not a fixed personality type.",
+      "tags": "deuteragonist protagonist character roles",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "unreliable-narrator",
+      "title": "Unreliable narrator",
+      "content": "An unreliable narrator presents events through a perspective that may be incomplete, mistaken, biased or deceptive. The story may reveal contradictions between the narrator's account and other evidence, inviting the audience to reassess what happened.",
+      "tags": "unreliable narrator plot twist perspective",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    }
+  ]
+}
