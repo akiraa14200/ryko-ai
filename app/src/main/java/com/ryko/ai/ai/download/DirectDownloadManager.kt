@@ -6,7 +6,6 @@ import android.database.Cursor
 import android.net.Uri
 import android.os.Environment
 import android.os.StatFs
-import android.webkit.URLUtil
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay
@@ -26,6 +25,12 @@ data class DownloadProgress(
 class DirectDownloadManager(context: Context) {
     private val appContext = context.applicationContext
     private val manager = appContext.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager
+    @Volatile private var activeDownloadId: Long? = null
+
+    fun cancelActive() {
+        activeDownloadId?.let { manager.remove(it) }
+        activeDownloadId = null
+    }
 
     suspend fun download(
         asset: DownloadAsset,
@@ -33,6 +38,7 @@ class DirectDownloadManager(context: Context) {
         onProgress: (DownloadProgress) -> Unit
     ): File = withContext(Dispatchers.IO) {
         require(Uri.parse(asset.url).scheme == "https") { "Only secure HTTPS downloads are allowed." }
+        require(asset.fileName.matches(Regex("[A-Za-z0-9._-]{1,120}"))) { "Unsafe download filename." }
         val host = Uri.parse(asset.url).host.orEmpty()
         val allowed = when {
             asset.id.startsWith("qwen") -> host == "huggingface.co"
@@ -59,6 +65,7 @@ class DirectDownloadManager(context: Context) {
             .setAllowedOverRoaming(false)
             .setDestinationUri(Uri.fromFile(temporaryFile))
         val downloadId = manager.enqueue(request)
+        activeDownloadId = downloadId
 
         try {
             while (true) {
@@ -103,6 +110,7 @@ class DirectDownloadManager(context: Context) {
             manager.remove(downloadId)
             throw error
         } finally {
+            if (activeDownloadId == downloadId) activeDownloadId = null
             if (temporaryFile.exists()) temporaryFile.delete()
         }
     }
