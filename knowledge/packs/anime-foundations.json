@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "anime-foundations",
+  "title": "Anime Foundations",
+  "version": 1,
+  "entries": [
+    {
+      "id": "anime-definition",
+      "title": "What anime means",
+      "content": "Anime is the common Japanese term for animation. Outside Japan, it is often used for animation produced in Japan or strongly associated with Japanese animation styles and industry. Anime includes television series, films, original video animation, web releases and short-form works.",
+      "tags": "anime definition animation Japan",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-formats",
+      "title": "Common anime release formats",
+      "content": "Television anime is broadcast or streamed as episodes. Anime films are feature-length or short theatrical or streaming works. OVA means original video animation, traditionally released directly to home video. ONA means original net animation, first distributed online. Specials are extra episodes or short releases that may accompany a main series.",
+      "tags": "TV OVA ONA movie special format",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-cour",
+      "title": "What a cour means",
+      "content": "A cour is a programming block of roughly three months, commonly associated with about 10 to 13 weekly episodes. A two-cour series typically spans around six months, but episode counts and schedules can vary.",
+      "tags": "cour season episodes broadcast",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-season",
+      "title": "Anime seasons and cours are different",
+      "content": "A season is a broad release or production grouping, while a cour is a broadcast scheduling unit of roughly three months. Fans and platforms sometimes use the words loosely, so a season is not always exactly one cour.",
+      "tags": "season cour terminology",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-adaptation",
+      "title": "Anime adaptation types",
+      "content": "An adaptation may follow a manga, light novel, novel, game, visual novel, web novel or original concept. Adaptations can be faithful, compressed, expanded or substantially reworked. Check the source material and official production notes before claiming an adaptation is exact.",
+      "tags": "adaptation manga novel game original",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-filler",
+      "title": "What filler means",
+      "content": "Filler usually refers to anime-original material that is not adapted from the main source storyline. The term is often used by fans for episodes that can be skipped without losing the central adapted plot, but some anime-original episodes develop characters or themes.",
+      "tags": "filler canon anime original",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-canon",
+      "title": "Canon and continuity",
+      "content": "Canon is material treated as part of a story's accepted continuity. What counts as canon can depend on the creator, publisher, adaptation and franchise. Anime-original scenes, films and spin-offs should not automatically be labelled canon or non-canon without an authoritative source.",
+      "tags": "canon continuity franchise",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-production",
+      "title": "Anime production roles",
+      "content": "Anime production involves roles such as director, series composition, screenplay, character design, animation direction, key animation, background art, compositing, sound direction and music. A studio name alone does not identify every artist or explain the work of a production committee.",
+      "tags": "studio director animation production staff",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-release-status",
+      "title": "How to describe release status accurately",
+      "content": "Use separate labels for announced, in production, scheduled, currently airing, completed and delayed. An announcement does not prove a release date. For current schedules, prefer official publisher, distributor or production channels and include the date checked.",
+      "tags": "release status schedule announced airing",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    },
+    {
+      "id": "anime-spoilers",
+      "title": "Spoiler-aware answering",
+      "content": "Do not reveal major plot twists, deaths, hidden identities or final outcomes unless the user requests spoilers or confirms they have finished the story. When progress is unknown, answer using premise-level information and ask which episode or chapter the user has reached if needed.",
+      "tags": "spoiler policy episode progress",
+      "sourceName": "Ryko AI editorial knowledge pack",
+      "sourceUrl": ""
+    }
+  ]
+}
