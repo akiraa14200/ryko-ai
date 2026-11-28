@@ -7,6 +7,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
+import java.io.RandomAccessFile
 
 data class InstalledModel(
     val file: File,
@@ -19,6 +20,7 @@ class ModelFileManager(context: Context) {
     private val modelDirectory = File(appContext.filesDir, "models")
 
     suspend fun importGguf(uri: Uri): Result<InstalledModel> = withContext(Dispatchers.IO) {
+        var temporary: File? = null
         runCatching {
             modelDirectory.mkdirs()
             val displayName = queryDisplayName(uri) ?: "imported-model.gguf"
@@ -29,26 +31,34 @@ class ModelFileManager(context: Context) {
             val safeName = displayName
                 .replace(Regex("[^A-Za-z0-9._-]"), "_")
                 .take(120)
-            val temporary = File(modelDirectory, "$safeName.part")
+            temporary = File(modelDirectory, "$safeName.part")
             val destination = File(modelDirectory, safeName)
 
             appContext.contentResolver.openInputStream(uri).use { input ->
                 requireNotNull(input) { "Unable to open the selected file." }
-                FileOutputStream(temporary).use { output ->
+                FileOutputStream(temporary!!).use { output ->
                     input.copyTo(output, bufferSize = 1024 * 1024)
                     output.fd.sync()
                 }
             }
 
-            require(temporary.length() > 10L * 1024L * 1024L) {
+            require(temporary!!.length() > 10L * 1024L * 1024L) {
                 "The selected file is too small to be a valid language model."
             }
+            RandomAccessFile(temporary!!, "r").use { file ->
+                val magic = ByteArray(4)
+                file.readFully(magic)
+                require(magic.contentEquals(byteArrayOf(0x47, 0x47, 0x55, 0x46))) {
+                    "This file does not have a valid GGUF header."
+                }
+            }
+
             if (destination.exists()) destination.delete()
-            check(temporary.renameTo(destination)) { "Could not finalize the model file." }
+            check(temporary!!.renameTo(destination)) { "Could not finalize the model file." }
 
             InstalledModel(destination, safeName, destination.length())
         }.onFailure {
-            File(modelDirectory, "unused.part").delete()
+            temporary?.delete()
         }
     }
 
