@@ -7,7 +7,8 @@ data class DownloadAsset(
     val url: String,
     val fileName: String,
     val sizeLabel: String,
-    val sha256: String? = null
+    val sha256: String? = null,
+    val expectedSizeBytes: Long? = null
 )
 
 object DownloadCatalog {
@@ -15,11 +16,32 @@ object DownloadCatalog {
         DownloadAsset(
             id = "qwen3-0.6b-q4km",
             title = "Qwen3 0.6B · Q4_K_M",
-            description = "Small starter model for testing local inference. Lower capability than the larger candidates.",
+            description = "Small starter model for checking that local inference works. Less capable than the larger models.",
             url = "https://huggingface.co/SandLogicTechnologies/Qwen3-GGUF/resolve/main/Qwen_Qwen3-0.6B-Q4_K_M.gguf",
             fileName = "Qwen3-0.6B-Q4_K_M.gguf",
             sizeLabel = "About 484 MB",
-            sha256 = "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14"
+            sha256 = "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14",
+            expectedSizeBytes = 484_000_000L
+        ),
+        DownloadAsset(
+            id = "qwen3-1.7b-q4km",
+            title = "Qwen3 1.7B · Q4_K_M",
+            description = "Recommended first serious model candidate. Still needs a real-device memory and speed benchmark.",
+            url = "https://huggingface.co/ggml-org/Qwen3-1.7B-GGUF/resolve/daeb8e2d528a760970442092f6bf1e55c3b659eb/Qwen3-1.7B-Q4_K_M.gguf",
+            fileName = "Qwen3-1.7B-Q4_K_M.gguf",
+            sizeLabel = "About 1.28 GB",
+            sha256 = "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+            expectedSizeBytes = 1_280_000_000L
+        ),
+        DownloadAsset(
+            id = "qwen3-4b-q4km",
+            title = "Qwen3 4B · Q4_K_M",
+            description = "Advanced experimental option. Around 2.5 GB on disk; may exceed comfortable RAM once runtime and context cache are included. Not recommended as the default until tested.",
+            url = "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf",
+            fileName = "Qwen3-4B-Q4_K_M.gguf",
+            sizeLabel = "About 2.5 GB",
+            sha256 = "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+            expectedSizeBytes = 2_500_000_000L
         )
     )
 
