@@ -27,6 +27,8 @@ class IntelligencePackManager(context: Context) {
         }
     }
 
+    fun cancelActiveDownload() = downloader.cancelActive()
+
     fun installedPacks(): List<Pair<String, String>> = database.installedPacks()
 
     fun removePack(packId: String) {
